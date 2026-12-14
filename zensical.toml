@@ -96,6 +96,25 @@ show_root_members_full_path = true
 heading_level = 3
 
 
+[project.plugins.llmstxt]
+full_output = "llms-full.txt"
+
+[project.plugins.llmstxt.sections]
+"User Guide" = [
+    "index.md",
+    "tutorial.md",
+    "dispatch.md",
+    "leader-election.md",
+    "observability.md",
+]
+"Reference" = [
+    "api.md",
+    "api-sqlalchemy.md",
+    "api-typing.md",
+    "glossary.md",
+]
+
+
 # ----------------------------------------------------------------------------
 # Markdown extensions.
 #
